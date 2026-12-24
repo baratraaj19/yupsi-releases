@@ -1,11 +1,11 @@
-# Relvo downloads
+# Yupsi downloads
 
-Relvo runs your terminals and AI coding agents on a computer that stays on, so
+Yupsi runs your terminals and AI coding agents on a computer that stays on, so
 you can leave one device and carry on from another.
 
-- [Website and downloads](https://relvo-navy.vercel.app)
-- [Guide](https://relvo-navy.vercel.app/guide)
-- [All versions](https://github.com/baratraaj19/relvo-releases/releases)
+- [Website and downloads](https://yupsi.vercel.app)
+- [Guide](https://yupsi.vercel.app/guide)
+- [All versions](https://github.com/baratraaj19/yupsi-releases/releases)
 
 This repository holds the installers and what the apps need to find updates.
 The source code is not here.
